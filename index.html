@@ -18,10 +18,19 @@ footer{border-top:1px solid #ffffff16;padding:26px 0 34px;color:var(--muted);fon
 .modal{position:fixed;inset:0;background:#090918eF;display:none;place-items:center;padding:18px;z-index:30}.modal.open{display:grid}.game-window{width:min(760px,100%);background:#17172f;border:1px solid #ffffff2c;border-radius:16px;overflow:hidden;box-shadow:0 25px 90px #0009}.game-top{display:flex;justify-content:space-between;align-items:center;padding:15px 18px;border-bottom:1px solid #ffffff19}.game-top strong{font:11px 'Press Start 2P';line-height:1.7}.game-top button{border:0;background:#ffffff12;color:white;border-radius:8px;padding:8px 12px}.game-stage{padding:16px}.hud{display:flex;justify-content:space-between;color:var(--muted);font-weight:700;font-size:13px;margin-bottom:12px}.hud b{color:var(--yellow)}#gameCanvas{display:block;width:100%;max-height:440px;aspect-ratio:16/9;background:#0b1027;border:1px solid #ffffff22;border-radius:8px;image-rendering:pixelated}.game-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:13px;flex-wrap:wrap}.game-controls span{font-size:12px;color:var(--muted)}.game-controls button{border:0;background:var(--yellow);color:#15152c;padding:10px 15px;border-radius:8px;font-weight:800}.mobile-controls{display:none;gap:8px}.mobile-controls button{background:#ffffff16;color:white;border:1px solid #ffffff25;border-radius:8px;padding:10px 14px}
 @media(max-width:760px){nav{display:none}.hero{padding:65px 0 45px}.pixel-orbit{left:-65px;opacity:.5}.pixel-star{right:5%;top:50px}.game-grid{grid-template-columns:1fr;max-width:480px;margin:auto}.art{height:190px}.stats{gap:20px}.stat strong{font-size:11px}.feature-strip{align-items:flex-start}.section-head p{display:none}.brand{font-size:13px}}
 @media(max-width:420px){.wrap{padding:0 16px}h1{letter-spacing:-3px}.hero p{font-size:15px}.hero-actions{flex-direction:column;max-width:220px;margin:25px auto 0}.stats{gap:14px}.stat small{font-size:10px}.mobile-controls{display:flex}}
+
+/* NOVA creator platform */
+.creator-nav{display:flex;gap:10px;align-items:center}.creator-nav a{color:#c8c3e5;text-decoration:none;font-size:13px;font-weight:800}.creator-nav a:hover{color:#52e5ff}
+.platform-section{padding:38px 0 58px}.platform-panel{background:linear-gradient(145deg,#211f45,#17172f);border:1px solid #ffffff20;border-radius:18px;padding:24px}.platform-panel h3{font:12px 'Press Start 2P';line-height:1.8;margin:0 0 12px}.platform-panel p,.muted{color:#aaa6ca;font-size:13px;line-height:1.6}
+.studio-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.studio-field{display:grid;gap:7px;margin:12px 0}.studio-field label{font-size:12px;color:#c8c3e5;font-weight:800}.studio-field input,.studio-field select,.studio-field textarea,.auth-fields input{width:100%;background:#101024;color:#f7f4ff;border:1px solid #ffffff2a;border-radius:9px;padding:11px;font:13px 'DM Sans',sans-serif}.studio-field textarea{min-height:260px;resize:vertical;font-family:Consolas,monospace;line-height:1.5}.studio-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.studio-actions button,.small-btn{border:0;border-radius:9px;padding:10px 13px;font-weight:800;background:#ffffff15;color:white}.studio-actions .primary-action{background:#ffe66d;color:#17152d}.studio-actions button:disabled{opacity:.45;cursor:not-allowed}
+.preview-frame{width:100%;height:320px;border:1px solid #ffffff25;border-radius:10px;background:white}.status-line{font-size:12px;color:#aaa6ca;min-height:20px;margin-top:9px}.auth-fields{display:grid;grid-template-columns:1fr 1fr;gap:9px}.auth-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}.auth-actions button{border:0;border-radius:9px;padding:10px 14px;font-weight:800;background:#ffe66d;color:#17152d}.auth-actions .quiet{background:#ffffff15;color:white}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.published-card{background:#1d1c3b;border:1px solid #ffffff1c;border-radius:13px;padding:16px;min-width:0}.published-card h4{font:10px 'Press Start 2P';line-height:1.8;margin:8px 0}.published-card p{font-size:12px;color:#aaa6ca;line-height:1.5;overflow-wrap:anywhere}.published-card .play-btn{margin-top:8px}.pill-status{display:inline-block;padding:5px 8px;border-radius:6px;background:#ffffff12;color:#ffe66d;font-size:10px;font-weight:800}
+@media(max-width:760px){.creator-nav{display:none}.studio-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr}.auth-fields{grid-template-columns:1fr}.platform-panel{padding:17px}}
+
 </style>
 </head>
 <body>
-<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><div class="brand"><div class="brand-mark">N</div>N<span>OVA</span></div><nav><a href="#arcade">Arcade</a><a href="#about">About</a></nav><button class="top-cta" onclick="document.querySelector('#arcade').scrollIntoView({behavior:'smooth'})">PLAY NOW ↗</button></div></header>
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><div class="brand"><div class="brand-mark">N</div>N<span>OVA</span></div><nav><a href="#arcade">Arcade</a><a href="#explore">Explore</a><a href="#studio">Create a game</a><a href="#account">Account</a></nav><button class="top-cta" onclick="document.querySelector('#arcade').scrollIntoView({behavior:'smooth'})">PLAY NOW ↗</button></div></header>
 <main>
 <div class="hero wrap"><div class="pixel-orbit"></div><div class="pixel-star">✦</div><div class="eyebrow">YOUR NEXT HIGH SCORE STARTS HERE</div><h1>WELCOME TO<br><span class="nova">NOVA</span></h1><p>A tiny universe of big adventures. Pick a game, beat your best score, and make every pixel count.</p><div class="hero-actions"><button class="primary" onclick="document.querySelector('#arcade').scrollIntoView({behavior:'smooth'})">EXPLORE ARCADE →</button><button class="secondary" onclick="document.querySelector('#about').scrollIntoView({behavior:'smooth'})">WHAT IS NOVA?</button></div><div class="stats"><div class="stat"><strong>03</strong><small>ARCADE GAMES</small></div><div class="stat"><strong>∞</strong><small>REPLAY VALUE</small></div><div class="stat"><strong>FREE</strong><small>ALWAYS PLAY</small></div></div></div>
 <section class="wrap" id="arcade"><div class="section-head"><div><div class="kicker">CHOOSE YOUR ADVENTURE</div><h2>THE ARCADE</h2></div><p>Three games. Endless chances to level up.</p></div>
@@ -31,6 +40,48 @@ footer{border-top:1px solid #ffffff16;padding:26px 0 34px;color:var(--muted);fon
 <article class="game-card"><div class="art jump"><canvas id="artJump" width="480" height="220"></canvas></div><div class="game-info"><div class="game-meta"><span class="tag">PLATFORMER</span><span class="best">BEST: <b id="best-jump">0</b></span></div><h3>JUMP QUEST</h3><p>Jump across platforms, collect stars, and keep climbing.</p><button class="play-btn" onclick="openGame('jump')">PLAY GAME →</button></div></article>
 </div></section>
 <section class="wrap" id="about"><div class="feature-strip"><div><h3>A NEW WORLD, ONE PIXEL AT A TIME.</h3><p>NOVA is an independent arcade project. More adventures are on the way.</p></div><div class="feature-icon">🕹️</div></div></section>
+
+<section class="wrap platform-section" id="explore">
+ <div class="section-head"><div><div class="kicker">MADE BY THE COMMUNITY</div><h2>EXPLORE GAMES</h2></div><p>Approved creations from NOVA players.</p></div>
+ <div id="galleryStatus" class="status-line">Connecting to NOVA library…</div>
+ <div id="communityGallery" class="gallery-grid"><div class="platform-panel"><p>Loading published games…</p></div></div>
+</section>
+<section class="wrap platform-section" id="studio">
+ <div class="section-head"><div><div class="kicker">BUILD SOMETHING PLAYABLE</div><h2>NOVA STUDIO</h2></div><p>Create, test, and submit your HTML game.</p></div>
+ <div class="studio-grid">
+  <div class="platform-panel">
+   <h3>GAME DETAILS</h3>
+   <div class="studio-field"><label for="gameName">GAME TITLE</label><input id="gameName" maxlength="60" placeholder="My awesome game"></div>
+   <div class="studio-field"><label for="gameDescription">DESCRIPTION</label><input id="gameDescription" maxlength="500" placeholder="What is your game about?"></div>
+   <div class="studio-field"><label for="gameCategory">CATEGORY</label><select id="gameCategory"><option>Arcade</option><option>Action</option><option>Puzzle</option><option>Platformer</option><option>Strategy</option><option>Other</option></select></div>
+   <div class="studio-field"><label for="gameCode">HTML GAME CODE</label><textarea id="gameCode" spellcheck="false" aria-label="HTML game code"></textarea></div>
+   <div class="studio-actions"><button class="primary-action" id="previewCode">▶ PREVIEW</button><button id="starterCode">LOAD STARTER</button><button id="saveDraft">SAVE DRAFT</button><button id="exportGame">EXPORT HTML</button></div>
+   <div class="studio-field"><label for="gameUpload">OR IMPORT AN HTML FILE (MAX 5 MB)</label><input id="gameUpload" type="file" accept=".html,text/html"></div>
+   <div class="studio-actions"><button class="primary-action" id="submitGame">SUBMIT FOR REVIEW</button></div>
+   <div id="studioStatus" class="status-line">Drafts stay in this browser. Publishing requires an account and moderator approval.</div>
+  </div>
+  <div class="platform-panel">
+   <h3>LIVE PREVIEW</h3>
+   <p>Games run in an isolated preview. External network access is blocked in the player frame for safety.</p>
+   <iframe id="studioPreview" class="preview-frame" title="Game preview" sandbox="allow-scripts"></iframe>
+   <div style="height:18px"></div>
+   <h3>MY SUBMISSIONS</h3>
+   <p>Your submitted games and their review status.</p>
+   <div id="mySubmissions" class="status-line">Sign in to see your submissions.</div>
+  </div>
+ </div>
+</section>
+<section class="wrap platform-section" id="account">
+ <div class="section-head"><div><div class="kicker">CREATOR ACCESS</div><h2>YOUR ACCOUNT</h2></div></div>
+ <div class="platform-panel">
+  <h3>CREATE AN ACCOUNT OR SIGN IN</h3>
+  <p>Use an email you can access. A parent or guardian should help manage accounts and any account-related settings.</p>
+  <div class="auth-fields"><input id="authEmail" type="email" autocomplete="email" placeholder="Email address"><input id="authPassword" type="password" autocomplete="current-password" placeholder="Password (at least 6 characters)"></div>
+  <div class="auth-actions"><button id="signUp">CREATE ACCOUNT</button><button id="signIn" class="quiet">SIGN IN</button><button id="signOut" class="quiet" hidden>SIGN OUT</button></div>
+  <div id="authStatus" class="status-line">Not signed in.</div>
+ </div>
+</section>
+
 </main>
 <footer><div class="wrap footer-inner"><div class="footer-brand">N<span>OVA</span> ARCADE</div><div>Made for curious players. © 2026 NOVA</div><div>PLAY • EXPLORE • REPEAT</div></div></footer>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Game window"><div class="game-window"><div class="game-top"><strong id="gameTitle">SPACE RUSH</strong><button onclick="closeGame()" aria-label="Close game">✕ CLOSE</button></div><div class="game-stage"><div class="hud"><span>SCORE: <b id="score">0</b></span><span id="gameHint">Move with ← → or A / D</span><span>BEST: <b id="bestNow">0</b></span></div><canvas id="gameCanvas" width="640" height="360"></canvas><div class="game-controls"><span id="controlText">Use arrow keys or A / D to move.</span><div class="mobile-controls" id="mobileControls"><button id="leftBtn">◀</button><button id="actionBtn">▲</button><button id="rightBtn">▶</button></div><button id="startBtn" onclick="startGame()">START GAME</button></div></div></div></div>
@@ -70,5 +121,131 @@ function tickJump(){jumpFrames++;let p=jumper,oldY=p.y;if((keys[' ']||keys.arrow
 function artDraw(id,type){let c=$(id),g=c.getContext('2d');g.imageSmoothingEnabled=false;g.fillStyle=type==='space'?'#24205c':type==='maze'?'#16475b':'#56306e';g.fillRect(0,0,480,220);for(let i=0;i<40;i++){g.fillStyle='#ffffff99';g.fillRect((i*83)%480,(i*41)%220,3,3)}if(type==='space'){g.fillStyle='#52e5ff';g.beginPath();g.moveTo(240,65);g.lineTo(205,145);g.lineTo(240,130);g.lineTo(275,145);g.closePath();g.fill();g.fillStyle='#ff9b5c';g.fillRect(231,145,18,25);for(let i=0;i<6;i++){g.fillStyle='#a8a1c1';g.fillRect(45+i*73,(i*37)%180+15,18,18)}}if(type==='maze'){for(let y=0;y<5;y++)for(let x=0;x<10;x++)if((x*y+x+y)%3===0){g.fillStyle='#63b8c9';g.fillRect(75+x*34,25+y*34,29,29)}g.fillStyle='#ffe66d';g.fillRect(90,55,18,18);g.fillStyle='#79f2b3';g.fillRect(390,160,18,18)}if(type==='jump'){g.fillStyle='#a78bfa';[[55,170,130],[230,130,100],[350,85,95],[150,55,85]].forEach(a=>g.fillRect(...a,12));g.fillStyle='#ffe66d';g.fillRect(270,85,20,25);g.fillStyle='#ff5ca8';g.fillRect(276,92,5,5)}}
 artDraw('#artSpace','space');artDraw('#artMaze','maze');artDraw('#artJump','jump');
 </script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(() => {
+ 'use strict';
+ const SUPABASE_URL = 'https://xelpatweczmtbswinyxd.supabase.co';
+ const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_pjJnbg4b8hfRbrZizw9YUw_kxbEsIvl';
+ const MAX_BYTES = 5 * 1024 * 1024;
+ const $ = id => document.getElementById(id);
+ const starter = '<!doctype html>\\n<html lang="en">\\n<head>\\n<meta charset="utf-8">\\n<meta name="viewport" content="width=device-width,initial-scale=1">\\n<title>My NOVA Game</title>\\n<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#101024;color:white;font:20px Arial;text-align:center}button{padding:12px 20px;border:0;border-radius:8px;background:#ffe66d;font-weight:bold;cursor:pointer}</style>\\n</head>\\n<body>\\n<main><h1>My First Game</h1><p>Make your first NOVA creation!</p><button id="play">CLICK ME</button><p id="score">Score: 0</p></main>\\n<script>let n=0;document.getElementById("play").onclick=()=>{document.getElementById("score").textContent="Score: "+(++n)};<\\/script>\\n</body>\\n</html>';
+ let client = null, currentUser = null, selectedFile = null;
+ const status = (id,msg) => { if($(id)) $(id).textContent=msg; };
+ const setBusy = (busy) => $('submitGame').disabled = busy;
+ function secureHtml(source) {
+   const csp = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data: blob:; font-src data:; media-src data: blob:; connect-src \'none\'; form-action \'none\'; base-uri \'none\';">';
+   if (/<head[\\s>]/i.test(source)) return source.replace(/<head([^>]*)>/i, '<head$1>'+csp);
+   return '<!doctype html><html><head>'+csp+'</head><body>'+source+'</body></html>';
+ }
+ function showPreview(source) {
+   $('studioPreview').srcdoc = secureHtml(source);
+ }
+ function loadStarter(){ $('gameCode').value=starter; showPreview(starter); status('studioStatus','Starter game loaded. Edit the HTML, then preview it.'); }
+ function getSource(){ return $('gameCode').value.trim(); }
+ function validHtml(source) {
+   return source.length>0 && /<html[\\s>]/i.test(source) && /<body[\\s>]/i.test(source);
+ }
+ function downloadHtml(){
+   const source=getSource(); if(!validHtml(source)){status('studioStatus','Add a complete HTML document before exporting.');return;}
+   const blob=new Blob([source],{type:'text/html'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+   a.href=url;a.download=(($('gameName').value||'nova-game').trim().replace(/[^a-z0-9-_]+/gi,'-').toLowerCase()||'nova-game')+'.html';
+   a.click();URL.revokeObjectURL(url);status('studioStatus','HTML file exported.');
+ }
+ function escapeText(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+ async function init(){
+   loadStarter();
+   if(!window.supabase){status('galleryStatus','Supabase library did not load. Check your internet connection.');return;}
+   client=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);
+   const {data:{session}}=await client.auth.getSession();
+   currentUser=session?.user||null; updateAccount();
+   client.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;updateAccount();});
+   await loadGallery();
+ }
+ function updateAccount(){
+   $('signOut').hidden=!currentUser;
+   status('authStatus',currentUser?'Signed in as '+currentUser.email:'Not signed in.');
+   if(currentUser) loadMySubmissions(); else status('mySubmissions','Sign in to see your submissions.');
+ }
+ async function signUp(){
+   if(!client)return;
+   const email=$('authEmail').value.trim(),password=$('authPassword').value;
+   if(!email||password.length<6){status('authStatus','Enter a valid email and a password with at least 6 characters.');return;}
+   const {error}=await client.auth.signUp({email,password});
+   status('authStatus',error?error.message:'Account request created. Check your email for a confirmation link, then sign in.');
+ }
+ async function signIn(){
+   if(!client)return;
+   const {data,error}=await client.auth.signInWithPassword({email:$('authEmail').value.trim(),password:$('authPassword').value});
+   if(error)status('authStatus',error.message);else{currentUser=data.user;updateAccount();}
+ }
+ async function loadGallery(){
+   const {data,error}=await client.from('games').select('id,title,description,category,file_path,created_at').eq('status','approved').order('created_at',{ascending:false}).limit(60);
+   if(error){status('galleryStatus','Could not load games: '+error.message);return;}
+   const host=$('communityGallery');host.replaceChildren();
+   if(!data.length){status('galleryStatus','No community games have been approved yet. Be the first to submit one!');return;}
+   status('galleryStatus',data.length+' approved game'+(data.length===1?'':'s')+' in the library.');
+   data.forEach(game=>{
+     const card=document.createElement('article');card.className='published-card';
+     card.innerHTML='<span class="pill-status">'+escapeText(game.category)+'</span><h4>'+escapeText(game.title)+'</h4><p>'+escapeText(game.description||'A community-made NOVA game.')+'</p><button class="play-btn">PLAY GAME →</button>';
+     card.querySelector('button').addEventListener('click',()=>playPublished(game));
+     host.append(card);
+   });
+ }
+ async function playPublished(game){
+   status('galleryStatus','Loading '+game.title+'…');
+   const {data,error}=await client.storage.from('nova-games').download(game.file_path);
+   if(error){status('galleryStatus','Could not load this game: '+error.message);return;}
+   const source=await data.text(),blob=new Blob([secureHtml(source)],{type:'text/html'}),url=URL.createObjectURL(blob);
+   const frame=document.createElement('iframe');frame.title=game.title;frame.sandbox='allow-scripts';frame.style='position:fixed;inset:4vh 3vw;width:94vw;height:92vh;background:white;z-index:1000;border:4px solid #a78bfa;border-radius:12px';
+   const close=document.createElement('button');close.textContent='CLOSE GAME ✕';close.style='position:fixed;right:4vw;top:5vh;z-index:1001;padding:10px 14px;border:0;border-radius:8px;background:#ffe66d;font-weight:bold;cursor:pointer';
+   const shade=document.createElement('div');shade.style='position:fixed;inset:0;background:#080817ed;z-index:999';
+   const done=()=>{URL.revokeObjectURL(url);frame.remove();close.remove();shade.remove();};
+   close.addEventListener('click',done);shade.addEventListener('click',done);
+   frame.src=url;document.body.append(shade,frame,close);status('galleryStatus','Playing '+game.title+'.');
+ }
+ async function loadMySubmissions(){
+   const {data,error}=await client.from('games').select('id,title,status,created_at').eq('owner_id',currentUser.id).order('created_at',{ascending:false}).limit(100);
+   if(error){status('mySubmissions','Could not load submissions: '+error.message+' (check the NOVA SQL setup).');return;}
+   if(!data.length){status('mySubmissions','You have not submitted any games yet.');return;}
+   $('mySubmissions').innerHTML=data.map(g=>'<div style="padding:9px 0;border-bottom:1px solid #ffffff18"><strong>'+escapeText(g.title)+'</strong> — <span class="pill-status">'+escapeText(g.status.toUpperCase())+'</span></div>').join('');
+ }
+ async function submitGame(){
+   if(!client){status('studioStatus','NOVA publishing is not connected.');return;}
+   if(!currentUser){status('studioStatus','Please sign in before submitting a game.');$('account').scrollIntoView({behavior:'smooth'});return;}
+   const title=$('gameName').value.trim(),description=$('gameDescription').value.trim(),category=$('gameCategory').value;
+   if(!title||title.length>60){status('studioStatus','Enter a game title (1–60 characters).');return;}
+   let file=selectedFile;
+   if(!file){const source=getSource();if(!validHtml(source)){status('studioStatus','Provide a complete HTML game or import an .html file.');return;}file=new File([source], 'game.html',{type:'text/html'});}
+   if(file.size>MAX_BYTES){status('studioStatus','This file is larger than 5 MB.');return;}
+   if(!file.name.toLowerCase().endsWith('.html')){status('studioStatus','Only .html game files are accepted.');return;}
+   setBusy(true);status('studioStatus','Uploading your game securely…');
+   const path=currentUser.id+'/'+crypto.randomUUID()+'.html';
+   const {error:uploadError}=await client.storage.from('nova-games').upload(path,file,{contentType:'text/html',upsert:false});
+   if(uploadError){setBusy(false);status('studioStatus','Upload failed: '+uploadError.message);return;}
+   const {error:insertError}=await client.from('games').insert({owner_id:currentUser.id,title,description,category,file_path:path,status:'pending'});
+   if(insertError){
+     await client.storage.from('nova-games').remove([path]);
+     setBusy(false);status('studioStatus','Submission record failed: '+insertError.message);return;
+   }
+   selectedFile=null;$('gameUpload').value='';setBusy(false);
+   status('studioStatus','Submitted! Your game is private until a moderator approves it.');
+   await loadMySubmissions();
+ }
+ $('previewCode').addEventListener('click',()=>{const s=getSource();if(!validHtml(s)){status('studioStatus','Please enter a complete HTML document.');return;}showPreview(s);status('studioStatus','Preview updated.');});
+ $('starterCode').addEventListener('click',loadStarter);
+ $('saveDraft').addEventListener('click',()=>{localStorage.setItem('nova-studio-draft',JSON.stringify({title:$('gameName').value,description:$('gameDescription').value,category:$('gameCategory').value,code:getSource()}));status('studioStatus','Draft saved on this device only.');});
+ $('exportGame').addEventListener('click',downloadHtml);
+ $('gameUpload').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;if(file.size>MAX_BYTES){status('studioStatus','File is larger than 5 MB.');e.target.value='';return;}if(!file.name.toLowerCase().endsWith('.html')){status('studioStatus','Choose an .html file.');e.target.value='';return;}selectedFile=file;const source=await file.text();$('gameCode').value=source;showPreview(source);status('studioStatus','Imported '+file.name+'. Review the preview before submitting.');});
+ $('submitGame').addEventListener('click',submitGame);
+ $('signUp').addEventListener('click',signUp);$('signIn').addEventListener('click',signIn);
+ $('signOut').addEventListener('click',async()=>{await client.auth.signOut();currentUser=null;updateAccount();});
+ const saved=localStorage.getItem('nova-studio-draft');
+ if(saved){try{const d=JSON.parse(saved);$('gameName').value=d.title||'';$('gameDescription').value=d.description||'';$('gameCategory').value=d.category||'Arcade';$('gameCode').value=d.code||starter;showPreview($('gameCode').value);}catch{}}
+ init().catch(e=>status('galleryStatus','Connection error: '+e.message));
+})();
+</script>
+
 </body>
 </html>
