@@ -136,7 +136,7 @@ artDraw('#artSpace','space');artDraw('#artMaze','maze');artDraw('#artJump','jump
  const setBusy = (busy) => $('submitGame').disabled = busy;
  function secureHtml(source) {
    const csp = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data: blob:; font-src data:; media-src data: blob:; connect-src \'none\'; form-action \'none\'; base-uri \'none\';">';
-   if (/<head[\\s>]/i.test(source)) return source.replace(/<head([^>]*)>/i, '<head$1>'+csp);
+   if (/<head[\s>]/i.test(source)) return source.replace(/<head([^>]*)>/i, '<head$1>'+csp);
    return '<!doctype html><html><head>'+csp+'</head><body>'+source+'</body></html>';
  }
  function showPreview(source) {
@@ -145,7 +145,7 @@ artDraw('#artSpace','space');artDraw('#artMaze','maze');artDraw('#artJump','jump
  function loadStarter(){ $('gameCode').value=starter; showPreview(starter); status('studioStatus','Starter game loaded. Edit the HTML, then preview it.'); }
  function getSource(){ return $('gameCode').value.trim(); }
  function validHtml(source) {
-   return source.length>0 && /<html[\\s>]/i.test(source) && /<body[\\s>]/i.test(source);
+   return source.length>0 && /<html[\s>]/i.test(source) && /<body[\s>]/i.test(source);
  }
  function downloadHtml(){
    const source=getSource(); if(!validHtml(source)){status('studioStatus','Add a complete HTML document before exporting.');return;}
